@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso Radiestesia Descomplicada | Adriana Silveira</title>
+    <meta name="description" content="Aprenda o método exato para usar 4 mesas poderosas de radiestesia e atenda com total segurança, mesmo sendo iniciante.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #8E7A9B;
+            --dark-text: #333333;
+            --light-text: #555555;
+            --background-light: #FFFFFF;
+            --background-soft: #faf8f5;
+            --accent-color: #E6A853;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            color: var(--dark-text);
+            line-height: 1.7;
+            background-color: var(--background-soft);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            color: var(--dark-text);
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: #FFFFFF;
+            text-decoration: none;
+            padding: 18px 35px;
+            border-radius: 50px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+        }
+
+        /* --- Seções --- */
+        .hero {
+            background-color: var(--background-soft);
+            text-align: center;
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+        .hero h1 {
+            font-size: 2.8rem;
+            line-height: 1.2;
+            max-width: 700px;
+            margin: 0 auto 20px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto 30px;
+            color: var(--light-text);
+        }
+        .hero .microcopy {
+            font-size: 0.9rem;
+            margin-top: 10px;
+            color: #777;
+        }
+
+        .problem, .solution, .author-section, .guarantee, .faq {
+            background-color: var(--background-light);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+        }
+
+        .problem p {
+            font-size: 1.1rem;
+            text-align: center;
+            max-width: 700px;
+            margin: 20px auto 30px;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .benefit-item {
+            padding: 20px;
+            background-color: var(--background-soft);
+            border-left: 4px solid var(--primary-color);
+            border-radius: 5px;
+        }
+        .benefit-item h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .comparison-table th, .comparison-table td {
+            padding: 15px;
+            text-align: left;
+            border: 1px solid #ddd;
+        }
+        .comparison-table th {
+            background-color: var(--dark-text);
+            color: white;
+            font-family: 'Poppins';
+        }
+        .comparison-table td {
+            background-color: var(--background-light);
+        }
+        .comparison-table td:first-child { background-color: #fff0f0; }
+        .comparison-table td:last-child { background-color: #f0fff0; }
+
+        .testimonials-section {
+            background-color: var(--background-soft);
+        }
+        .testimonial {
+            background-color: #FFFFFF;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            margin-bottom: 25px;
+        }
+        .testimonial blockquote {
+            font-size: 1.1rem;
+            border-left: 4px solid var(--primary-color);
+            padding-left: 20px;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+        .testimonial footer {
+            font-weight: bold;
+            text-align: right;
+            color: var(--primary-color);
+        }
+
+        .offer-section {
+            text-align: center;
+        }
+        .offer-intro {
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+        .offer-intro ul {
+            list-style: none;
+            text-align: left;
+            max-width: 500px;
+            margin: 20px auto 0;
+        }
+        .offer-intro li::before {
+            content: '✅';
+            margin-right: 10px;
+            color: var(--primary-color);
+        }
+
+        .offer-stack {
+            list-style: none;
+            max-width: 600px;
+            margin: 30px auto;
+            text-align: left;
+        }
+        .offer-stack li {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .offer-stack span {
+            font-size: 0.9rem;
+            color: #777;
+            display: block;
+        }
+
+        .bonus-section {
+            background-color: var(--background-light);
+        }
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .bonus-item {
+            background-color: #fffaf2;
+            border: 2px solid var(--accent-color);
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .bonus-item h4 {
+            font-size: 1.3rem;
+        }
+        .bonus-item span {
+            display: block;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .cta-final-box {
+            border: 3px dashed var(--primary-color);
+            padding: 40px;
+            margin: 50px auto 0;
+            max-width: 700px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        .cta-final-box .price-total {
+            text-decoration: line-through;
+            color: #999;
+        }
+        .cta-final-box .price-final {
+            font-size: 2.5rem;
+            font-family: 'Poppins';
+            margin: 10px 0;
+        }
+        .cta-final-box .price-final span {
+            font-size: 1rem;
+            font-family: 'Lato';
+            font-weight: 400;
+        }
+        .cta-final-box .cta-button {
+            margin-top: 20px;
+        }
+        .cta-final-box .urgency {
+            font-size: 0.9rem;
+            margin-top: 20px;
+            color: var(--light-text);
+        }
+        
+        .author-section .container, .guarantee .container {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        .author-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        .guarantee img {
+            max-width: 150px;
+            flex-shrink: 0;
+        }
+
+        .faq-item {
+            margin-bottom: 25px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 15px;
+        }
+        .faq-item h4 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .whatsapp-button {
+            background-color: #25D366;
+            margin-top: 30px;
+        }
+        .whatsapp-button:hover {
+            background-color: #128C7E;
+        }
+
+        footer {
+            background-color: var(--dark-text);
+            color: #ccc;
+            text-align: center;
+            padding: 30px 20px;
+        }
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        /* --- Responsividade --- */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1.1rem; }
+            .section-title { font-size: 1.8rem; }
+            .benefits-grid, .bonus-grid { grid-template-columns: 1fr; }
+            .author-section .container, .guarantee .container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="container">
+            <h1>O Fim da Insegurança na Radiestesia. Domine 4 Mesas Terapêuticas em 4 Aulas Práticas e Transforme Seus Atendimentos.</h1>
+            <p>Descubra o passo a passo para escolher e aplicar os gráficos certos com total confiança, transformando seu conhecimento teórico em resultados práticos e eficazes para você e seus clientes.</p>
+            <a href="#oferta" class="cta-button">Sim, quero atender com segurança por apenas R$ 47!</a>
+            <p class="microcopy">Acesso imediato ao curso + Bônus Exclusivos + Garantia de 7 Dias.</p>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="problem">
+            <div class="container">
+                <h2 class="section-title">Você se identifica com essa paralisia na hora de atender?</h2>
+                <img src="https://via.placeholder.com/900x400.png?text=Confusão+e+Insegurança" alt="Pessoa confusa olhando para vários gráficos de radiestesia" style="width:100%; max-width:600px; display:block; margin: 30px auto; border-radius: 8px;">
+                <p>Você estuda, assiste a vídeos, baixa dezenas de gráficos... mas na hora de um atendimento real, a mente trava. A dúvida surge: <em>"Qual mesa eu uso para essa situação? E se eu escolher o gráfico errado? E se não funcionar?"</em></p>
+                <p>Essa insegurança não só impede que você ajude as pessoas com todo o seu potencial, como também sabota sua confiança. O conhecimento que você acumulou vira um peso, em vez de uma ferramenta de transformação. Você não está só. Esse é o obstáculo nº 1 de 9 em cada 10 radiestesistas iniciantes.</p>
+            </div>
+        </section>
+
+        <section class="solution">
+            <div class="container">
+                <h2 class="section-title">Imagine ter um mapa claro para agir com 100% de segurança em cada atendimento.</h2>
+                <p style="text-align:center; max-width:700px; margin: 0 auto;">E se, em vez de dezenas de opções confusas, você tivesse um arsenal enxuto e poderoso? Quatro mesas terapêuticas, cada uma com uma função clara, e um método simples para saber exatamente quando e como usar cada uma delas.</p>
+                <p style="text-align:center; max-width:700px; margin: 20px auto 0;">É exatamente isso que o <strong>Curso Radiestesia Descomplicada</strong> te entrega. Uma bússola. Um atalho prático para você sair da teoria e começar a gerar resultados reais.</p>
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <h4>✅ Clareza Absoluta</h4>
+                        <p>Entenda para que serve cada uma das 4 mesas, sem decoreba.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h4>✅ Confiança Inabalável</h4>
+                        <p>Aplique tratamentos sabendo exatamente o que está fazendo.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h4>✅ Resultados Visíveis</h4>
+                        <p>Veja a transformação acontecer já nas suas primeiras aplicações.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <h4>✅ Flexibilidade Total</h4>
+                        <p>Aprenda no seu ritmo, com aulas online que vão direto ao ponto.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="differentiator">
+            <div class="container">
+                <h2 class="section-title">Por que este método funciona enquanto outros cursos só acumulam poeira no seu HD?</h2>
+                <p style="text-align:center; max-width:700px; margin: 0 auto;">Chega de "obesidade mental". Nosso foco não é te dar mais informação, é te dar <strong>direção</strong>.</p>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Cursos Tradicionais (O Caos)</th>
+                            <th>Radiestesia Descomplicada (O Mapa)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>❌ Excesso de teoria e gráficos que paralisam</td>
+                            <td>✅ <strong>Foco em 4 mesas essenciais e práticas</strong></td>
+                        </tr>
+                        <tr>
+                            <td>❌ Aulas longas e sem aplicação imediata</td>
+                            <td>✅ <strong>Aulas curtas e direto ao ponto para você agir</strong></td>
+                        </tr>
+                        <tr>
+                            <td>❌ Você termina com mais dúvidas do que começou</td>
+                            <td>✅ <strong>Você sai com um método claro para atender</strong></td>
+                        </tr>
+                        <tr>
+                            <td>❌ Te ensinam "o quê", mas não "o como"</td>
+                            <td>✅ <strong>Entregamos o passo a passo exato da aplicação</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="testimonials-section">
+            <div class="container">
+                <h2 class="section-title">De "Travada" a Terapeuta Confiante: Veja o que Nossas Alunas Conquistaram.</h2>
+                <div class="testimonial">
+                    <blockquote>“Passei anos consumindo conteúdo sem conseguir aplicar. No dia 3 do curso, <strong>já fiz minha primeira sessão completa no meu marido.</strong> A casa ficou mais leve e eu também — finalmente usei o pêndulo com segurança.”</blockquote>
+                    <footer>— Neusa M.</footer>
+                </div>
+                <div class="testimonial">
+                    <blockquote>“Sempre travava na hora de escolher o gráfico. O método do curso mudou o jogo: ontem atendi duas clientes em sequência sem gaguejar. <strong>Cobrei R$ 87 cada e me senti profissional de verdade.</strong>”</blockquote>
+                    <footer>— Luciene F.</footer>
+                </div>
+                <div class="testimonial">
+                    <blockquote>“Eu tinha medo do julgamento da família. Comecei pelo protocolo familiar e apliquei na minha filha para foco nos estudos. <strong>Ela notou diferença e me pediu pra repetir.</strong> Ganhei confiança e o respeito deles.”</blockquote>
+                    <footer>— Rita C.</footer>
+                </div>
+                 <div class="testimonial">
+                    <blockquote>“Investi em cursos e não saía do lugar. Com os scripts prontos, <strong>fechei meus primeiros 3 atendimentos pagos em duas semanas.</strong> Tenho um método, e minhas clientes sentem a diferença.”</blockquote>
+                    <footer>— Carolina V.</footer>
+                </div>
+            </div>
+        </section>
+
+        <section class="offer-section">
+            <div class="container">
+                <h2 class="section-title">O Kit Completo para Você Destravar Seus Atendimentos na Radiestesia</h2>
+                <div class="offer-intro">
+                    <p>Este método foi desenhado para você que:</p>
+                    <ul>
+                        <li>É iniciante e <strong>sente insegurança</strong> para começar a aplicar.</li>
+                        <li>Já atende, mas <strong>perde tempo e confiança</strong> na hora de escolher as ferramentas certas.</li>
+                        <li>Busca um caminho <strong>prático, direto e sem enrolação</strong> para ter resultados.</li>
+                        <li>Quer sentir a alegria de <strong>ver a transformação acontecer</strong> através das suas mãos.</li>
+                    </ul>
+                </div>
+                <h3 style="margin-top: 50px;">Ao garantir seu acesso agora, você recebe:</h3>
+                <ul class="offer-stack">
+                    <li><strong>Curso Rápido "Radiestesia Descomplicada"</strong> <span>(Valor: R$ 197)</span></li>
+                    <li><strong>As 4 Mesas Poderosas em PDF</strong> <span>(Valor: R$ 97)</span></li>
+                    <li><strong>Acesso Vitalício e Suporte na Plataforma</strong> <span>(Valor: R$ 297)</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="bonus-section">
+            <div class="container">
+                <h2 class="section-title">Garanta sua vaga hoje e receba +R$ 2.988,00 em Bônus Exclusivos (GRÁTIS)</h2>
+                <div class="bonus-grid">
+                    <div class="bonus-item">
+                        <h4>⭐ BÔNUS 1: Formação Mesa de Diagnóstico</h4>
+                        <span>(Valor: R$ 997)</span>
+                        <p>O segredo para fazer uma análise precisa e impressionar seus clientes já no primeiro contato.</p>
+                    </div>
+                    <div class="bonus-item">
+                        <h4>⭐ BÔNUS 2: Formação Autodiagnóstico Terapêutico</h4>
+                        <span>(Valor: R$ 997)</span>
+                        <p>A ferramenta perfeita para você se autoaplicar, entender suas próprias energias e se manter equilibrada.</p>
+                    </div>
+                    <div class="bonus-item">
+                        <h4>⭐ BÔNUS 3: Imersão Energização da Alma</h4>
+                        <span>(Valor: R$ 497)</span>
+                        <p>21 dias de meditações guiadas para elevar sua vibração e potencializar seus atendimentos.</p>
+                    </div>
+                    <div class="bonus-item">
+                        <h4>⭐ BÔNUS 4: Imersão Autocura e Espiritualidade</h4>
+                        <span>(Valor: R$ 497)</span>
+                        <p>Descubra como usar a radiestesia como uma poderosa ferramenta de autocura e aprofunde sua conexão.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="oferta" class="cta-final">
+            <div class="container">
+                <div class="cta-final-box">
+                    <h3>RESUMO DA OFERTA:</h3>
+                    <ul class="offer-stack" style="text-align: center; max-width: 400px;">
+                        <li>✅ Curso Radiestesia Descomplicada</li>
+                        <li>✅ 4 Mesas Poderosas em PDF</li>
+                        <li>✅ Acesso Vitalício + Suporte</li>
+                        <li>✅ BÔNUS 1: Mesa de Diagnóstico</li>
+                        <li>✅ BÔNUS 2: Autodiagnóstico Terapêutico</li>
+                        <li>✅ BÔNUS 3: Imersão Energização da Alma</li>
+                        <li>✅ BÔNUS 4: Imersão Autocura</li>
+                    </ul>
+                    <p class="price-total">VALOR TOTAL: R$ 3.585,00</p>
+                    <p>SEU INVESTIMENTO HOJE:</p>
+                    <p class="price-final">Apenas 1x de R$ 47 <br><span>(ou menos que um lanche)</span></p>
+                    <a href="#" class="cta-button">QUERO DESTRAVAR MEUS ATENDIMENTOS POR APENAS R$ 47!</a>
+                    <p class="urgency"><strong>Atenção:</strong> Os bônus de alto valor podem ser removidos desta oferta a qualquer momento. Garanta o pacote completo enquanto está disponível.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="author-section">
+            <div class="container">
+                <img src="https://via.placeholder.com/200x200.png?text=Adriana+Silveira" alt="Foto da mentora Adriana Silveira" class="author-img">
+                <div>
+                    <h2>Sobre sua Mentora</h2>
+                    <p>Olá, eu sou <strong>Adriana Silveira</strong>. Com mais de 5 anos de prática, 4 mil atendimentos e centenas de alunas, eu entendi que o maior bloqueio do radiestesista não é a falta de conhecimento, mas a falta de um método claro. Minha missão é te entregar esse mapa, de forma simples e acolhedora, para que você sinta a segurança de transformar vidas (incluindo a sua) desde a primeira aplicação.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="guarantee">
+            <div class="container">
+                <img src="https://via.placeholder.com/150x150.png?text=Garantia+7+Dias" alt="Selo de Garantia Blindada de 7 Dias">
+                <div>
+                    <h2>Sua Segurança é Prioridade: Garantia Blindada de 7 Dias</h2>
+                    <p>Seu investimento é 100% seguro. Acesse o curso, assista às aulas, baixe os materiais. Se em até 7 dias você sentir que o método não é para você, por qualquer motivo, basta enviar um e-mail e nós devolvemos 100% do seu dinheiro. Sem ressentimentos, sem burocracia. <strong>O risco é todo meu.</strong></p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="faq">
+            <div class="container">
+                <h2 class="section-title">Ainda tem Dúvidas? Vamos resolver isso agora.</h2>
+                <div class="faq-item">
+                    <h4>"Preciso de experiência ou de algum material caro para começar?"</h4>
+                    <p>Não! O curso foi desenhado do zero, pensando em quem nunca usou um pêndulo. Se você tem um pêndulo (qualquer um!) e uma impressora, já pode começar.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>"Em quanto tempo terei acesso ao material?"</h4>
+                    <p>O acesso é imediato! Assim que seu pagamento for confirmado, você receberá os dados de acesso por e-mail e já poderá começar a estudar.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>"As mesas são fáceis de usar? Vou conseguir imprimir?"</h4>
+                    <p>Sim! Elas foram criadas para serem intuitivas e vêm em formato PDF de alta qualidade, prontas para imprimir em qualquer impressora caseira.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>"Terei suporte se ficar com alguma dúvida?"</h4>
+                    <p>Com certeza. Você poderá deixar suas perguntas diretamente na plataforma, abaixo de cada aula, e nossa equipe irá te auxiliar.</p>
+                </div>
+                <div style="text-align:center;">
+                    <p><strong>Ainda restou alguma pergunta?</strong></p>
+                    <a href="#" class="cta-button whatsapp-button">Clique aqui para falar conosco no WhatsApp</a>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>Adriana Silveira Terapias - Todos os direitos reservados © 2025</p>
+            <p>Este site não é afiliado ao Facebook ou a qualquer entidade do Facebook. Depois que você sair do Facebook, a responsabilidade não é deles e sim do nosso site.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
